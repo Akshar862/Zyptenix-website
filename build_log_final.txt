@@ -1,0 +1,130 @@
+
+> website-template@0.0.0 build
+> ng build
+
+- Building...
+
+FooterComponent initialized
+ERROR y [Error]
+    at r.send (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-QZP2S7SI.mjs:2:2837)
+    at e._subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:35:16588)
+    at e._trySubscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:4399)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:4344
+    at gt (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:2204)
+    at e.subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:4260)
+    at n.subscribe.s (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:20178)
+    at jo._next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:5409)
+    at jo.next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:2511)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/d4cc24d6-1fd7-41fc-bcda-9d0c6fcaebdd/chunk-SCYF2CWC.mjs:4:13619
+FooterComponent initialized
+FooterComponent initialized
+FooterComponent initialized
+FooterComponent initialized
+ContactComponent initialized
+ERROR y [Error]
+    at r.send (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-QZP2S7SI.mjs:2:2837)
+    at e._subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:35:16588)
+    at e._trySubscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:4399)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:4344
+    at gt (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:2204)
+    at e.subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:4260)
+    at n.subscribe.s (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:20178)
+    at jo._next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:5409)
+    at jo.next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:2511)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:13619
+ERROR y [Error]
+    at r.send (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-QZP2S7SI.mjs:2:2837)
+    at e._subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:35:16588)
+    at e._trySubscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:4399)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:4344
+    at gt (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:2204)
+    at e.subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:4260)
+    at n.subscribe.s (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:20178)
+    at jo._next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:5409)
+    at jo.next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:2511)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:13619
+FooterComponent initialized
+FooterComponent initialized
+FooterComponent initialized
+ERROR y [Error]
+    at r.send (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-QZP2S7SI.mjs:2:2837)
+    at e._subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:35:16588)
+    at e._trySubscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:4399)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:4344
+    at gt (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:2204)
+    at e.subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:4260)
+    at n.subscribe.s (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:20178)
+    at jo._next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:5409)
+    at jo.next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:2511)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/14bcfb61-3230-43e2-92d5-3511f1dda2f2/chunk-SCYF2CWC.mjs:4:13619
+FooterComponent initialized
+ERROR y [Error]
+    at r.send (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-QZP2S7SI.mjs:2:2837)
+    at e._subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:35:16588)
+    at e._trySubscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:4399)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:4344
+    at gt (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:2204)
+    at e.subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:4260)
+    at n.subscribe.s (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:20178)
+    at jo._next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:5409)
+    at jo.next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:2511)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/a5511ef3-2876-4f2d-908a-32401bcbce04/chunk-SCYF2CWC.mjs:4:13619
+FooterComponent initialized
+FooterComponent initialized
+FooterComponent initialized
+ERROR y [Error]
+    at r.send (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-QZP2S7SI.mjs:2:2837)
+    at e._subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:35:16588)
+    at e._trySubscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:4399)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:4344
+    at gt (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:2204)
+    at e.subscribe (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:4260)
+    at n.subscribe.s (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:20178)
+    at jo._next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:5409)
+    at jo.next (file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:2511)
+    at file:///F:/zyptenix%20new%20one/my-website-template/template_3/.angular/prerender-root/7bb39f61-099b-4787-93ef-fcdd931d4b24/chunk-SCYF2CWC.mjs:4:13619
+Browser bundles        
+Initial chunk files     | Names                |  Raw size | Estimated transfer size
+main-P4WECASG.js        | main                 | 673.18 kB |                56.05 kB
+styles-AF77G2LP.css     | styles               | 518.78 kB |                44.32 kB
+chunk-TRHIOW6X.js       | -                    | 167.69 kB |                48.17 kB
+polyfills-FFHMD2TL.js   | polyfills            |  33.71 kB |                11.02 kB
+
+                        | Initial total        |   1.36 MB |               159.56 kB
+
+Lazy chunk files        | Names                |  Raw size | Estimated transfer size
+chunk-TU5LP4FN.js       | industries-component | 103.91 kB |                 4.09 kB
+chunk-IH3U3H4H.js       | career-component     |   5.73 kB |                 1.80 kB
+
+
+Server bundles         
+Initial chunk files     | Names                |  Raw size
+server.mjs              | server               |   1.06 MB |                        
+chunk-7P7K7Q72.mjs      | -                    | 587.59 kB |                        
+chunk-C44SV6XW.mjs      | -                    | 385.76 kB |                        
+polyfills.server.mjs    | polyfills.server     | 262.30 kB |                        
+chunk-SCYF2CWC.mjs      | -                    | 180.20 kB |                        
+chunk-VVCT4QZE.mjs      | -                    |   2.48 kB |                        
+render-utils.server.mjs | render-utils.server  |   1.46 kB |                        
+main.server.mjs         | main.server          | 178 bytes |                        
+
+Lazy chunk files        | Names                |  Raw size
+chunk-3ANOYVXX.mjs      | industries-component | 103.97 kB |                        
+chunk-QZP2S7SI.mjs      | xhr2                 |  11.79 kB |                        
+chunk-P7GOLIR2.mjs      | career-component     |   5.79 kB |                        
+
+Prerendered 11 static routes.
+Output location: F:\zyptenix new one\my-website-template\template_3\dist\website-template
+
+Application bundle generation complete. [19.826 seconds]
+
+▲ [WARNING] Module 'aos' used by 'src/app/app.component.ts' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.io/guide/build#configuring-commonjs-dependencies
+
+
+▲ [WARNING] 1 rules skipped due to selector errors:
+  .form-floating>~label -> Did not expect successive traversals.
+
+
